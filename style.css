@@ -14,5 +14,28 @@ h1 {
     background-color: antiquewhite;
     padding: 10px;
     border: 3px solid black;
-    opacity: 0.7;
+    background-color: rgba(251, 248, 249, 0.82); 
+    margin-bottom: 250px;
+}
+.container {
+    display: flex;
+    justify-content: space-around;
+}
+.christmas {
+    height: 300px;
+    width: 200px;
+    background-color: rgba(251, 248, 249, 0.82); 
+}
+.block {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+}
+h3 {
+    font-size: 30px;
+    font-family: 'Montserrat', sans-serif;
+}
+.days, .hours, .minutes, .seconds {
+    font-size: 30px;
+    font-family: 'Montserrat', sans-serif;
 }
