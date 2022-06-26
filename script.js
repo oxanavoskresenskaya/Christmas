@@ -1,5 +1,5 @@
 function christmasCountdown() {
-    const christmasDate = new Date ('June 26, 2022 21:33');
+    const christmasDate = new Date ('June 26, 2022 22:05');
     const today = new Date();
     const diff = christmasDate - today;
 console.log(diff);
@@ -27,8 +27,14 @@ if (diff <= 0) {
     document.querySelector('.minutes').textContent = 0;
     document.querySelector('.seconds').textContent = 0;
     clearInterval(timeID);
+    marryChristmas();
 } 
 }
 
-
 let timeID = setInterval(christmasCountdown, 1000);
+
+function marryChristmas () {
+    const heading = document.querySelector('h1');
+    heading.textContent = 'MERRY CHRISTMAS!!!  HO-HO-HO!';
+    heading.classList.add ('red');
+}
