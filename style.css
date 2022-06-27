@@ -47,3 +47,7 @@ h3 {
     background-color: rgba(251, 248, 249, 0.82); 
     margin-bottom: 250px;
 }
+#myButton {
+  margin-left: 150px; 
+  margin-bottom: 50px;
+}

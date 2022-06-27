@@ -1,5 +1,5 @@
 function christmasCountdown() {
-    const christmasDate = new Date ('June 26, 2022 22:05');
+    const christmasDate = new Date ('June 27, 2022 12:00');
     const today = new Date();
     const diff = christmasDate - today;
 console.log(diff);
@@ -38,3 +38,16 @@ function marryChristmas () {
     heading.textContent = 'MERRY CHRISTMAS!!!  HO-HO-HO!';
     heading.classList.add ('red');
 }
+const button = document.querySelector('#myButton');
+const audio = document.querySelector('#song');
+    button.addEventListener('click', function() {
+        document.querySelector('#song').play();
+})
+button.addEventListener('click', function() {
+    if (audio.paused) {
+        audio.play();
+    }
+    else {
+        audio.pause();
+    }
+})
