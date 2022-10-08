@@ -1,5 +1,5 @@
 function christmasCountdown() {
-    const christmasDate = new Date ('June 2, 2022 21:30');
+    const christmasDate = new Date ('December 25, 2022 00:00');
     const today = new Date();
     const diff = christmasDate - today;
 console.log(diff);
