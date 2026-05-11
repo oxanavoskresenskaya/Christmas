@@ -66,7 +66,15 @@ h3 {
     position: relative;
     z-index: 10;
 }
-
+.play {
+    width: 150px;
+    height: 150px;
+    background-image: url('img/play.png');
+    background-size: contain;
+}
+.pause {
+    background-image: url('/img/pause.png');
+}
 @media all and (max-width: 1000px) {
     body {
         background-size: cover;

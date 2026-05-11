@@ -1,5 +1,5 @@
 function christmasCountdown() {
-  const christmasDate = new Date("December 25, 2025 00:00");
+  const christmasDate = new Date("December 25, 2026 00:00");
   const today = new Date();
   const diff = christmasDate - today;
   console.log(diff);
@@ -44,9 +44,12 @@ const audio = document.querySelector("#song");
 button.addEventListener("click", function () {
   if (audio.paused) {
     audio.play();
+    button.classList.toggle('pause');
   } else {
     audio.pause();
+    button.classList.toggle('pause');
   }
+  
 });
 particlesJS("particles-js", {
   particles: {
